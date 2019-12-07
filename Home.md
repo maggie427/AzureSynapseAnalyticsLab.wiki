@@ -5,3 +5,4 @@ References for the lab
 * [Tutorial: Load data to Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-load-from-azure-data-lake-store) 
 * [Workload management with resource classes in Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/resource-classes-for-workload-management)
 * [Data loading strategies for Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/design-elt-data-loading)
+* [Best practices for loading data into Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/guidance-for-loading-data)
