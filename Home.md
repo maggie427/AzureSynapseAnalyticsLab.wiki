@@ -8,3 +8,4 @@ References for the lab
 * [Best practices for loading data into Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/guidance-for-loading-data)
 * [Azure Synapse Analytics (formerly SQL DW) architecture](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/massively-parallel-processing-mpp-architecture)
 * [Best practices for SQL Analytics in Azure Synapse Analytics (formerly SQL DW)](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-best-practices)
+* [Guidance for designing distributed tables in Azure SQL Data Warehouse](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-tables-distribute)
